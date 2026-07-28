@@ -1,21 +1,48 @@
 {
   "status": "passed",
   "company": "Marítima Bahía de Cádiz",
-  "marker": "Marítima Bahía de Cádiz",
   "site": "/root/repos/web-demo-maritima-bahia-de-cadiz",
-  "port": 46153,
   "viewports": [
     {
       "name": "desktop",
       "width": 1440,
       "height": 900,
       "http": 200,
+      "pass": true,
+      "menuPass": true,
+      "title": "Marítima Bahía de Cádiz — Aduanas, Consignación y Tránsitos",
+      "companyVisible": true,
       "overflow": false,
       "offscreen": [],
       "broken": [],
-      "lazy": [],
+      "photos": [
+        {
+          "src": "assets/puerto-cadiz-hero.jpg",
+          "naturalWidth": 4578,
+          "naturalHeight": 3052
+        },
+        {
+          "src": "assets/entrada-puerto-cadiz.jpg",
+          "naturalWidth": 2500,
+          "naturalHeight": 1705
+        },
+        {
+          "src": "assets/buque-msc-shirley-cadiz.jpg",
+          "naturalWidth": 2816,
+          "naturalHeight": 2112
+        },
+        {
+          "src": "assets/remolcador-sargazos-cadiz.jpg",
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        }
+      ],
       "videoCount": 0,
-      "placeholders": [],
+      "lazyCount": 0,
+      "placeholders": 0,
+      "placeholderText": false,
+      "phoneCount": 5,
+      "emailCount": 6,
       "consoleErrors": [],
       "failedRequests": []
     },
@@ -24,12 +51,41 @@
       "width": 768,
       "height": 1024,
       "http": 200,
+      "pass": true,
+      "menuPass": true,
+      "title": "Marítima Bahía de Cádiz — Aduanas, Consignación y Tránsitos",
+      "companyVisible": true,
       "overflow": false,
       "offscreen": [],
       "broken": [],
-      "lazy": [],
+      "photos": [
+        {
+          "src": "assets/puerto-cadiz-hero.jpg",
+          "naturalWidth": 4578,
+          "naturalHeight": 3052
+        },
+        {
+          "src": "assets/entrada-puerto-cadiz.jpg",
+          "naturalWidth": 2500,
+          "naturalHeight": 1705
+        },
+        {
+          "src": "assets/buque-msc-shirley-cadiz.jpg",
+          "naturalWidth": 2816,
+          "naturalHeight": 2112
+        },
+        {
+          "src": "assets/remolcador-sargazos-cadiz.jpg",
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        }
+      ],
       "videoCount": 0,
-      "placeholders": [],
+      "lazyCount": 0,
+      "placeholders": 0,
+      "placeholderText": false,
+      "phoneCount": 5,
+      "emailCount": 6,
       "consoleErrors": [],
       "failedRequests": []
     },
@@ -38,21 +94,44 @@
       "width": 390,
       "height": 844,
       "http": 200,
+      "pass": true,
+      "menuPass": true,
+      "title": "Marítima Bahía de Cádiz — Aduanas, Consignación y Tránsitos",
+      "companyVisible": true,
       "overflow": false,
       "offscreen": [],
       "broken": [],
-      "lazy": [],
+      "photos": [
+        {
+          "src": "assets/puerto-cadiz-hero.jpg",
+          "naturalWidth": 4578,
+          "naturalHeight": 3052
+        },
+        {
+          "src": "assets/entrada-puerto-cadiz.jpg",
+          "naturalWidth": 2500,
+          "naturalHeight": 1705
+        },
+        {
+          "src": "assets/buque-msc-shirley-cadiz.jpg",
+          "naturalWidth": 2816,
+          "naturalHeight": 2112
+        },
+        {
+          "src": "assets/remolcador-sargazos-cadiz.jpg",
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        }
+      ],
       "videoCount": 0,
-      "placeholders": [],
+      "lazyCount": 0,
+      "placeholders": 0,
+      "placeholderText": false,
+      "phoneCount": 5,
+      "emailCount": 6,
       "consoleErrors": [],
       "failedRequests": []
     }
   ],
-  "screenshots": [
-    "/root/repos/web-demo-maritima-bahia-de-cadiz/qa-report/review-desktop.png",
-    "/root/repos/web-demo-maritima-bahia-de-cadiz/qa-report/review-tablet.png",
-    "/root/repos/web-demo-maritima-bahia-de-cadiz/qa-report/review-mobile.png"
-  ],
-  "finished_at": "2026-07-28T09:48:37.866Z",
-  "next_step": "visual_review"
+  "finishedAt": "2026-07-28T10:37:06.532Z"
 }
