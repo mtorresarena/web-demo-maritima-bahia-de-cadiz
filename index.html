@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marítima Bahía de Cádiz — Aduanas, Consignación y Tránsitos</title>
+<meta name="description" content="Marítima Bahía de Cádiz, S.L.: despachante de aduanas, consignataria de buques y transitaria autorizada en Cádiz y Algeciras desde 1997. Importación, exportación, Canarias y Maghreb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --timon:#00454A;
+  --petroleo:#062B33;
+  --agua:#D0F0F0;
+  --cobre:#B96A2B;
+  --cobre-suave:#D9A05B;
+  --papel:#F5F1E6;
+  --tinta:#10222B;
+  --linea:rgba(6,43,51,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;color:var(--tinta);background:var(--papel);line-height:1.6;font-size:16px}
+h1,h2,h3,.oswald{font-family:'Oswald',sans-serif;letter-spacing:.01em}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.kicker{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:500}
+
+/* ===== TOPBAR ===== */
+.topbar{background:var(--petroleo);color:var(--agua);font-size:.82rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;padding-top:8px;padding-bottom:8px;align-items:center}
+.topbar span b{color:#fff;font-weight:600}
+.topbar a{color:var(--agua);text-decoration:none}
+.topbar a:hover{color:var(--cobre-suave)}
+
+/* ===== HEADER ===== */
+header.site{background:var(--timon);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(6,43,51,.35)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:52px;height:40px;object-fit:contain;background:#fff;border-radius:4px;padding:3px}
+.brand .b1{font-family:'Oswald',sans-serif;font-weight:600;font-size:1.06rem;line-height:1.15;text-transform:uppercase;letter-spacing:.06em}
+.brand .b2{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--agua)}
+nav.main{display:flex;gap:22px;align-items:center}
+nav.main a{color:#EAF7F7;text-decoration:none;font-size:.86rem;font-weight:500;text-transform:uppercase;letter-spacing:.08em}
+nav.main a:hover{color:var(--cobre-suave)}
+nav.main a.cta{background:var(--cobre);color:#fff;padding:9px 18px;border-radius:3px}
+nav.main a.cta:hover{background:#a05a20}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:4px;padding:8px 12px;font-family:'Oswald',sans-serif;letter-spacing:.15em;font-size:.8rem;cursor:pointer;text-transform:uppercase}
+
+/* ===== HERO ===== */
+.hero{background:var(--petroleo);color:#fff;position:relative;overflow:hidden}
+.hero .rueda{position:absolute;right:0;top:50%;transform:translateY(-50%);width:480px;height:480px;opacity:.12;pointer-events:none;z-index:0}
+.hero .wrap{position:relative;padding-top:64px;padding-bottom:0}
+.hero .kicker{color:var(--cobre-suave);margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:600;line-height:1.12;max-width:820px;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--agua)}
+.hero p.lead{margin-top:20px;max-width:640px;color:#C8E4E4;font-size:1.05rem}
+.hero-cifra{display:flex;align-items:baseline;gap:22px;margin-top:34px;flex-wrap:wrap}
+.hero-cifra .num{font-family:'Oswald',sans-serif;font-size:clamp(4.2rem,9vw,7rem);font-weight:700;color:var(--cobre-suave);line-height:.9}
+.hero-cifra .txt{max-width:300px;font-size:.92rem;color:var(--agua);border-left:3px solid var(--cobre);padding-left:16px}
+.hero .acciones{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;padding:13px 26px;border-radius:3px}
+.btn.cobre{background:var(--cobre);color:#fff}
+.btn.cobre:hover{background:#a05a20}
+.btn.linea{border:1px solid rgba(208,240,240,.5);color:var(--agua)}
+.btn.linea:hover{border-color:var(--agua);color:#fff}
+/* banda B/L */
+.bl-band{margin-top:52px;background:rgba(208,240,240,.07);border-top:1px solid rgba(208,240,240,.22)}
+.bl-band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:0;padding-bottom:0}
+.bl-cell{padding:20px 22px;border-left:1px solid rgba(208,240,240,.18)}
+.bl-cell:first-child{border-left:none}
+.bl-cell .lbl{font-family:'Oswald',sans-serif;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--cobre-suave)}
+.bl-cell .val{margin-top:5px;font-size:.95rem;color:#fff;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
+.bl-cell .val a{color:#fff;text-decoration:none}
+.bl-cell .val a:hover{color:var(--cobre-suave)}
+
+/* ===== CIFRAS ===== */
+.cifras{background:var(--timon);color:#fff}
+.cifras .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.16);padding:0}
+.cifra{background:var(--timon);padding:30px 26px}
+.cifra .n{font-family:'Oswald',sans-serif;font-size:2.5rem;font-weight:700;color:var(--agua);line-height:1}
+.cifra .t{margin-top:8px;font-size:.86rem;color:#BFE3E3}
+
+/* ===== SECCIONES ===== */
+section{padding:72px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.6rem,3vw,2.3rem);text-transform:uppercase;font-weight:600;line-height:1.15}
+.sec-head .kicker{color:var(--cobre);display:block;margin-bottom:10px}
+.sec-head p{max-width:420px;font-size:.95rem;color:#3D545C}
+
+/* servicios */
+.servicios{background:var(--papel)}
+.grid-serv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.serv{background:#fff;border:1px solid var(--linea);border-top:4px solid var(--timon);padding:26px 24px;border-radius:3px}
+.serv .cod{font-family:'Oswald',sans-serif;font-size:.72rem;letter-spacing:.2em;color:var(--cobre);text-transform:uppercase}
+.serv h3{margin-top:10px;font-size:1.12rem;text-transform:uppercase;font-weight:600;line-height:1.25}
+.serv p{margin-top:10px;font-size:.9rem;color:#3D545C}
+.serv.destacado{background:var(--petroleo);color:#fff;border-top-color:var(--cobre)}
+.serv.destacado p{color:#BFE3E3}
+.serv.destacado h3{color:#fff}
+
+/* ===== B/L SIGNATURE ===== */
+.bl-seccion{background:var(--petroleo);color:#fff;position:relative;overflow:hidden}
+.bl-seccion .wrap{position:relative;z-index:1}
+.bl-seccion .rueda{position:absolute;left:0;top:50%;transform:translateY(-50%);width:440px;height:440px;opacity:.08;pointer-events:none;z-index:0}
+.bl-doc{position:relative;background:var(--papel);color:var(--tinta);border-radius:4px;padding:38px 40px;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  -webkit-mask:radial-gradient(circle 7px at 0 50%,transparent 97%,#000) left/22px 44px repeat-y,radial-gradient(circle 7px at 100% 50%,transparent 97%,#000) right/22px 44px repeat-y;
+  mask:radial-gradient(circle 7px at 0 50%,transparent 97%,#000) left/22px 44px repeat-y,radial-gradient(circle 7px at 100% 50%,transparent 97%,#000) right/22px 44px repeat-y;
+  mask-composite:intersect;-webkit-mask-composite:source-in}
+.bl-doc-head{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:2px solid var(--timon);padding-bottom:16px;flex-wrap:wrap}
+.bl-doc-head .t1{font-family:'Oswald',sans-serif;text-transform:uppercase;font-weight:700;font-size:1.25rem;letter-spacing:.08em;color:var(--timon)}
+.bl-doc-head .t2{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#6B7F85}
+.bl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:6px}
+.bl-f{border:1px dashed rgba(6,43,51,.3);padding:16px 18px;margin:-.5px}
+.bl-f .lbl{font-family:'Oswald',sans-serif;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cobre)}
+.bl-f .val{margin-top:6px;font-weight:600;font-size:.98rem;line-height:1.45}
+.bl-f .val small{display:block;font-weight:400;font-size:.82rem;color:#4A5F66}
+.bl-sello{position:absolute;right:34px;bottom:26px;width:128px;height:128px;border:3px solid var(--cobre);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-10deg);color:var(--cobre);font-family:'Oswald',sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;padding:12px;background:rgba(185,106,43,.06)}
+.bl-doc .pie{margin-top:22px;border-top:2px solid var(--timon);padding-top:14px;font-size:.8rem;color:#4A5F66;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ===== SEDES ===== */
+.sedes{background:var(--agua)}
+.grid-sedes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sede{background:#fff;border:1px solid var(--linea);border-radius:3px;padding:28px}
+.sede h3{font-size:1.15rem;text-transform:uppercase;color:var(--timon);font-weight:600}
+.sede .rol{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cobre);font-family:'Oswald',sans-serif}
+.sede ul{list-style:none;margin-top:14px}
+.sede li{padding:7px 0;border-bottom:1px solid var(--linea);font-size:.93rem}
+.sede li:last-child{border-bottom:none}
+.sede li b{font-weight:600}
+.sede a{color:var(--timon);font-weight:600;text-decoration:none}
+.sede a:hover{color:var(--cobre)}
+.sede img{margin-top:16px;width:280px;max-width:100%;border:1px solid var(--linea);border-radius:3px;display:block}
+.grid-deps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.dep{background:var(--petroleo);color:#fff;border-radius:3px;padding:18px}
+.dep .d1{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:.9rem;letter-spacing:.1em;color:var(--agua)}
+.dep a{display:block;margin-top:8px;font-size:.8rem;color:#fff;word-break:break-all;text-decoration:none}
+.dep a:hover{color:var(--cobre-suave)}
+
+/* ===== CALIDAD ===== */
+.calidad{background:var(--papel)}
+.cal-flex{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center}
+.cal-flex img{width:280px;max-width:100%;border:1px solid var(--linea);border-radius:4px;background:#fff;padding:14px;display:block}
+.cal-flex h2{font-size:clamp(1.4rem,2.6vw,2rem);text-transform:uppercase;color:var(--timon);font-weight:600;line-height:1.2}
+.cal-flex p{margin-top:14px;font-size:.96rem;color:#3D545C;max-width:560px}
+.sello-inline{display:inline-block;margin-top:18px;border:2px solid var(--cobre);color:var(--cobre);font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;padding:10px 20px;border-radius:3px;transform:rotate(-2deg)}
+
+/* ===== CONTACTO ===== */
+.contacto{background:var(--petroleo);color:#fff}
+.contacto .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:start}
+.contacto h2{font-size:clamp(1.6rem,3vw,2.3rem);text-transform:uppercase;font-weight:600;line-height:1.15}
+.contacto .kicker{color:var(--cobre-suave);display:block;margin-bottom:10px}
+.contacto p{margin-top:14px;color:#C8E4E4;font-size:.98rem;max-width:480px}
+.contacto .acciones{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+.ficha{background:rgba(208,240,240,.06);border:1px solid rgba(208,240,240,.2);border-radius:4px;padding:26px}
+.ficha .row{padding:10px 0;border-bottom:1px solid rgba(208,240,240,.16);font-size:.93rem}
+.ficha .row:last-child{border-bottom:none}
+.ficha .lbl{font-family:'Oswald',sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cobre-suave);display:block}
+.ficha a{color:#fff;text-decoration:none;font-weight:600}
+.ficha a:hover{color:var(--cobre-suave)}
+
+/* ===== FOOTER ===== */
+footer{background:#04191F;color:#9DC4C4;font-size:.82rem;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:980px){
+  .grid-serv{grid-template-columns:repeat(2,1fr)}
+  .grid-deps{grid-template-columns:repeat(2,1fr)}
+  .bl-band .wrap{grid-template-columns:repeat(2,1fr)}
+  .bl-cell:nth-child(3){border-left:none}
+  .cifras .wrap{grid-template-columns:repeat(2,1fr)}
+  .cal-flex{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:760px){
+  .hero .rueda{width:330px;height:330px}
+  .bl-seccion .rueda{width:330px;height:330px}
+  .bl-band .wrap{grid-template-columns:1fr}
+  .bl-cell{border-left:none;border-top:1px solid rgba(208,240,240,.18)}
+  .bl-cell:first-child{border-top:none}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--timon);flex-direction:column;align-items:flex-start;padding:18px 24px;gap:14px;box-shadow:0 14px 24px rgba(6,43,51,.4)}
+  nav.main.abierto{display:flex}
+  .menu-btn{display:block}
+  .grid-serv{grid-template-columns:1fr}
+  .grid-sedes{grid-template-columns:1fr}
+  .grid-deps{grid-template-columns:1fr}
+  .contacto .grid{grid-template-columns:1fr}
+  .bl-grid{grid-template-columns:1fr}
+  .bl-doc{padding:28px 30px}
+  .bl-sello{position:static;margin:22px auto 0;transform:rotate(-6deg)}
+  section{padding:54px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><b>Sede Cádiz:</b> Avenida del Puerto, 1</span>
+    <span><b>Oficina Algeciras:</b> Teniente Maroto, 3</span>
+    <a href="tel:+34956265100"><b>Tel:</b> 956 265 100</a>
+    <a href="mailto:maritima@puertodecadiz.com"><b>Email:</b> maritima@puertodecadiz.com</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#inicio">
+      <img src="assets/logo-maritima-bahia.jpg" alt="Logotipo de Marítima Bahía de Cádiz" width="280" height="216">
+      <span>
+        <span class="b1">Marítima Bahía de Cádiz</span><br>
+        <span class="b2">Aduanas · Tránsitos · Consignación</span>
+      </span>
+    </a>
+    <button class="menu-btn" aria-controls="menu-principal" aria-expanded="false" id="menuBtn">Menú</button>
+    <nav class="main" id="menu-principal" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#documento">Tráficos</a>
+      <a href="#sedes">Sedes</a>
+      <a href="#calidad">Calidad</a>
+      <a class="cta" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio" style="padding:0">
+  <svg class="rueda" viewBox="0 0 200 200" fill="none" stroke="#D0F0F0" stroke-width="4" aria-hidden="true">
+    <circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="14" fill="#D0F0F0" stroke="none"/>
+    <g stroke-linecap="round">
+      <line x1="100" y1="10" x2="100" y2="190"/><line x1="10" y1="100" x2="190" y2="100"/>
+      <line x1="36" y1="36" x2="164" y2="164"/><line x1="164" y1="36" x2="36" y2="164"/>
+    </g>
+    <g fill="#D0F0F0" stroke="none">
+      <circle cx="100" cy="10" r="7"/><circle cx="100" cy="190" r="7"/><circle cx="10" cy="100" r="7"/><circle cx="190" cy="100" r="7"/>
+      <circle cx="36" cy="36" r="7"/><circle cx="164" cy="164" r="7"/><circle cx="164" cy="36" r="7"/><circle cx="36" cy="164" r="7"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <p class="kicker">Despachante de aduanas · Consignataria de buques · Transitaria autorizada</p>
+    <h1>Su mercancía, despachada en la bahía: <em>importación, exportación y Canarias</em> sin fricción aduanera</h1>
+    <p class="lead">Marítima Bahía de Cádiz, S.L. gestiona sus despachos aduaneros de importación y exportación, la consignación de buques y los tránsitos internacionales desde Cádiz y Algeciras, con línea propia hacia Canarias y el Maghreb.</p>
+    <div class="hero-cifra">
+      <span class="num">1997</span>
+      <span class="txt">Fundada en Cádiz por Ignacio González, cuarta generación de una familia de profesionales del sector del tránsito y la consignación.</span>
+    </div>
+    <div class="acciones">
+      <a class="btn cobre" href="#contacto">Solicitar despacho</a>
+      <a class="btn linea" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+  <div class="bl-band">
+    <div class="wrap">
+      <div class="bl-cell"><span class="lbl">Shipper / Consignatario</span><div class="val">Marítima Bahía de Cádiz, S.L. · CIF B11410289</div></div>
+      <div class="bl-cell"><span class="lbl">Port of loading</span><div class="val">Cádiz · Avenida del Puerto, 1</div></div>
+      <div class="bl-cell"><span class="lbl">Notify party</span><div class="val"><a href="tel:+34956265100">956 265 100</a></div></div>
+      <div class="bl-cell"><span class="lbl">Booking</span><div class="val"><a href="mailto:maritima@puertodecadiz.com">maritima@puertodecadiz.com</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CIFRAS -->
+<div class="cifras">
+  <div class="wrap">
+    <div class="cifra"><div class="n">1997</div><div class="t">Constituida el 17 de julio de 1997; 4ª generación familiar del sector</div></div>
+    <div class="cifra"><div class="n">2</div><div class="t">Sedes operativas: Cádiz (central) y Algeciras</div></div>
+    <div class="cifra"><div class="n">3</div><div class="t">Empresas del grupo: aduanas y consignación, Maghreb y transporte</div></div>
+    <div class="cifra"><div class="n">ISO</div><div class="t">Certificado ISO 9001:2015 de gestión de calidad</div></div>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section class="servicios" id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">Servicios</span><h2>Todo el despacho, bajo un mismo timón</h2></div>
+      <p>Del conocimiento de embarque al levante de aduana: un único interlocutor para toda la cadena documental y operativa de su mercancía.</p>
+    </div>
+    <div class="grid-serv">
+      <article class="serv"><span class="cod">IMP-01</span><h3>Despacho de aduanas de importación</h3><p>Gestión integral del despacho de sus importaciones: clasificación, documentación y levante ante la aduana.</p></article>
+      <article class="serv"><span class="cod">EXP-02</span><h3>Despacho de aduanas de exportación</h3><p>Tramitación completa de exportaciones para que su mercancía salga sin demoras del puerto.</p></article>
+      <article class="serv destacado"><span class="cod">CON-03</span><h3>Consignación de buques</h3><p>Representación del armador en puerto: escala, documentación del buque, tripulación y operativa portuaria.</p></article>
+      <article class="serv"><span class="cod">CAN-04</span><h3>Tráfico con Canarias</h3><p>Departamento propio para exportación e importación con las Islas Canarias y su régimen aduanero específico.</p></article>
+      <article class="serv"><span class="cod">MAG-05</span><h3>Tránsitos con el Maghreb</h3><p>Euro Transit Maghreb mueve mercancía a través del Estrecho, principalmente con Marruecos.</p></article>
+      <article class="serv"><span class="cod">TRA-06</span><h3>Transporte de contenedores</h3><p>Transgades, empresa del grupo, realiza el movimiento de contenedores de importación y exportación con flota propia de camiones.</p></article>
+      <article class="serv"><span class="cod">INT-07</span><h3>Tránsitos internacionales</h3><p>Transitaria autorizada: coordinación puerta a puerta de sus envíos internacionales y su documentación.</p></article>
+      <article class="serv"><span class="cod">DOC-08</span><h3>Gestión documental</h3><p>Enlaces directos con la sede electrónica de la AEAT y las bases de datos de aduanas de la UE para agilizar trámites.</p></article>
+      <article class="serv destacado"><span class="cod">24-09</span><h3>Grupo Marítima Bahía</h3><p>Tres empresas especializadas —aduanas y consignación, Maghreb y transporte— que cubren toda la cadena logística.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE B/L -->
+<section class="bl-seccion" id="documento">
+  <svg class="rueda" viewBox="0 0 200 200" fill="none" stroke="#D0F0F0" stroke-width="4" aria-hidden="true">
+    <circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="14" fill="#D0F0F0" stroke="none"/>
+    <g stroke-linecap="round"><line x1="100" y1="10" x2="100" y2="190"/><line x1="10" y1="100" x2="190" y2="100"/><line x1="36" y1="36" x2="164" y2="164"/><line x1="164" y1="36" x2="36" y2="164"/></g>
+    <g fill="#D0F0F0" stroke="none"><circle cx="100" cy="10" r="7"/><circle cx="100" cy="190" r="7"/><circle cx="10" cy="100" r="7"/><circle cx="190" cy="100" r="7"/><circle cx="36" cy="36" r="7"/><circle cx="164" cy="164" r="7"/><circle cx="164" cy="36" r="7"/><circle cx="36" cy="164" r="7"/></g>
+  </svg>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker" style="color:var(--cobre-suave)">Nuestro documento</span><h2 style="color:#fff">Cada envío, un conocimiento de embarque bien cerrado</h2></div>
+    </div>
+    <div class="bl-doc">
+      <div class="bl-doc-head">
+        <span class="t1">Bill of Lading · Conocimiento de embarque</span>
+        <span class="t2">Marítima Bahía de Cádiz, S.L. · Nº B11410289</span>
+      </div>
+      <div class="bl-grid">
+        <div class="bl-f"><span class="lbl">Shipper / Exportador</span><div class="val">Su empresa<small>Importación · Exportación · Canarias</small></div></div>
+        <div class="bl-f"><span class="lbl">Consignee / Consignatario</span><div class="val">Marítima Bahía de Cádiz, S.L.<small>Despachante de aduanas · Consignataria · Transitaria autorizada</small></div></div>
+        <div class="bl-f"><span class="lbl">Port of loading</span><div class="val">CÁDIZ<small>Avenida del Puerto, 1 — sede central</small></div></div>
+        <div class="bl-f"><span class="lbl">Port of discharge</span><div class="val">ALGECIRAS · CANARIAS · MAGHREB<small>Tráficos del grupo por el Estrecho y con las islas</small></div></div>
+        <div class="bl-f"><span class="lbl">Notify party</span><div class="val">Departamentos especializados<small>Importación · Exportación · Canarias · Algeciras</small></div></div>
+        <div class="bl-f"><span class="lbl">Freight &amp; handling</span><div class="val">Transgades<small>Transporte de contenedores con flota propia</small></div></div>
+      </div>
+      <div class="bl-sello">ISO 9001:2015 · Calidad certificada</div>
+      <div class="pie"><span>Documento meramente ilustrativo de los tráficos reales del grupo.</span><span>Cádiz · 1997–2026</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SEDES -->
+<section class="sedes" id="sedes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">Sedes y departamentos</span><h2>Dos puertos, cuatro equipos a su disposición</h2></div>
+      <p>Sede central en el puerto de Cádiz y oficina en Algeciras, con departamentos especializados por tráfico y email directo.</p>
+    </div>
+    <div class="grid-sedes">
+      <article class="sede">
+        <span class="rol">Sede central</span>
+        <h3>Cádiz</h3>
+        <ul>
+          <li><b>Dirección:</b> Avenida del Puerto, 1 — 11006 Cádiz</li>
+          <li><b>Teléfono:</b> <a href="tel:+34956265100">956 265 100</a></li>
+          <li><b>Email:</b> <a href="mailto:maritima@puertodecadiz.com">maritima@puertodecadiz.com</a></li>
+        </ul>
+      </article>
+      <article class="sede">
+        <span class="rol">Oficina</span>
+        <h3>Algeciras</h3>
+        <ul>
+          <li><b>Dirección:</b> Teniente Maroto, 3, 3ª — 11201 Algeciras</li>
+          <li><b>Teléfono:</b> <a href="tel:+34956639947">956 639 947</a> · <b>Fax:</b> 956 666 805</li>
+          <li><b>Email:</b> <a href="mailto:algeciras@maritimabahia.com">algeciras@maritimabahia.com</a></li>
+        </ul>
+        <img src="assets/tarjeta-algeciras.jpg" alt="Tarjeta de visita oficial de la oficina de Algeciras de Marítima Bahía de Cádiz" width="280" height="109">
+      </article>
+    </div>
+    <div class="grid-deps">
+      <div class="dep"><span class="d1">Importación</span><a href="mailto:import@puertodecadiz.com">import@puertodecadiz.com</a></div>
+      <div class="dep"><span class="d1">Exportación</span><a href="mailto:maritima@puertodecadiz.com">maritima@puertodecadiz.com</a></div>
+      <div class="dep"><span class="d1">Canarias</span><a href="mailto:canarias@puertodecadiz.com">canarias@puertodecadiz.com</a></div>
+      <div class="dep"><span class="d1">Algeciras</span><a href="mailto:algeciras@maritimabahia.com">algeciras@maritimabahia.com</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CALIDAD -->
+<section class="calidad" id="calidad">
+  <div class="wrap">
+    <div class="cal-flex">
+      <img src="assets/logo-maritima-bahia.jpg" alt="Logotipo oficial de Marítima Bahía de Cádiz, medio timón verde" width="280" height="216">
+      <div>
+        <span class="kicker" style="color:var(--cobre)">Calidad</span>
+        <h2>Procesos certificados ISO 9001:2015</h2>
+        <p>Preocupados por la calidad, en Marítima Bahía de Cádiz hemos superado las auditorías que certifican nuestros procesos. Nuestra política de calidad y el certificado ISO 9001:2015 están a disposición de nuestros clientes, porque en aduanas cada documento cuenta.</p>
+        <span class="sello-inline">ISO 9001:2015 · Certificado de calidad</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="kicker">Contacto</span>
+        <h2>¿Preparamos su próximo despacho?</h2>
+        <p>Cuéntenos qué mercancía mueve y por qué puerto entra o sale. Le responde el departamento especializado: importación, exportación, Canarias o Algeciras.</p>
+        <div class="acciones">
+          <a class="btn cobre" href="mailto:maritima@puertodecadiz.com">Escribir a exportación</a>
+          <a class="btn linea" href="tel:+34956265100">Llamar al 956 265 100</a>
+        </div>
+      </div>
+      <div class="ficha">
+        <div class="row"><span class="lbl">Empresa</span>Marítima Bahía de Cádiz, S.L. — CIF B11410289</div>
+        <div class="row"><span class="lbl">Sede central</span>Avenida del Puerto, 1 — 11006 Cádiz</div>
+        <div class="row"><span class="lbl">Teléfono</span><a href="tel:+34956265100">956 265 100</a></div>
+        <div class="row"><span class="lbl">Email</span><a href="mailto:maritima@puertodecadiz.com">maritima@puertodecadiz.com</a></div>
+        <div class="row"><span class="lbl">Oficina Algeciras</span>Teniente Maroto, 3, 3ª — <a href="tel:+34956639947">956 639 947</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Marítima Bahía de Cádiz, S.L. — Aduanas · Tránsitos · Consignación de buques</span>
+    <span>Grupo: Marítima Bahía de Cádiz · Euro Transit Maghreb · Transgades</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn');
+  var nav=document.getElementById('menu-principal');
+  if(!btn||!nav)return;
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&nav.classList.contains('abierto')){
+      nav.classList.remove('abierto');
+      btn.setAttribute('aria-expanded','false');
+      btn.focus();
+    }
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('abierto');btn.setAttribute('aria-expanded','false');}
+  });
+})();
+</script>
+</body>
+</html>
